@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Mustafa 👋
 
-<!--
-**xll5o7/xll5o7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🤖 AI Student | Python Developer
 
-Here are some ideas to get you started:
+I'm a student interested in Artificial Intelligence and Software Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently Learning
+- Python
+- Machine Learning
+- Deep Learning
+- Java & OOP
+
+### 🛠️ Projects
+- Animal Classification using Deep Learning
+- Personal Finance Management System
+
+### 🎯 My Goal
+Building real-world projects and growing as an AI Developer.
+
+---
+*Learning something new every day.*
